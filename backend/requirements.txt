@@ -1,0 +1,20 @@
+# Core API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+python-multipart>=0.0.12
+
+# Database
+sqlalchemy>=2.0.36
+
+# Document extraction
+pypdf>=5.1.0
+python-docx>=1.1.2
+
+# Google Gemini AI SDK
+google-genai>=1.0.0
+
+# Testing
+pytest>=8.3.0
+httpx>=0.28.0
